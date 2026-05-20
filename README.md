@@ -19,12 +19,12 @@ Passionate about the intersection of data and intelligence. I specialize in buil
 ## 📂 Featured Projects
 
 ### 🤖 AI Engineering & Generative AI
-* **[Retrieval-Augmented Generation (RAG) System](https://github.com/MAHEZANOVRAYUDA/Nama-Repo-RAG-Kamu)** – Developed a cutting-edge RAG pipeline integrating Large Language Models (LLMs) with vector embeddings to enable precise, context-aware semantic search and document-based question-answering.
+* **[Retrieval-Augmented Generation (RAG) System](https://github.com/MAHEZANOVRAYUDA/RAG-BCA)** – Developed a cutting-edge RAG pipeline integrating Large Language Models (LLMs) with vector embeddings to enable precise, context-aware semantic search and document-based question-answering.
 * **[CNN Cat vs Dog Classifier](https://github.com/MAHEZANOVRAYUDA/CNN_CatvDog)** – Implemented a Convolutional Neural Network for high-accuracy image classification. Focused on optimizing model weights and reducing overfitting.
 * **[Real-time Sentiment Analysis](https://github.com/MAHEZANOVRAYUDA/SentimentAnalysis)** – Built an NLP-based application to categorize user sentiment, deployed via an interactive web interface.
 
 ### 📊 Data Science & Multi-Case Machine Learning
-* **[Comprehensive AI/ML Multi-Case Repository](https://github.com/MAHEZANOVRAYUDA/Nama-Repo-MultiCase-Kamu)** – A diverse compilation of real-world AI/ML use cases tackling various industry problems. Demonstrates end-to-end expertise in Exploratory Data Analysis (EDA), advanced feature engineering, and model benchmarking.
+* **[Comprehensive AI/ML Multi-Case Repository](https://github.com/MAHEZANOVRAYUDA/AI-ML_DL-Project-Portofolio)** – A diverse compilation of real-world AI/ML use cases tackling various industry problems. Demonstrates end-to-end expertise in Exploratory Data Analysis (EDA), advanced feature engineering, and model benchmarking.
 * **[Credit Risk Modeling](https://github.com/MAHEZANOVRAYUDA/Credit_Risk_Analysis)** – Developed a machine learning pipeline to predict loan default probability, helping financial institutions make data-driven lending decisions.
 * **[Home Pricing Regression](https://github.com/MAHEZANOVRAYUDA/Regression_HomePricingStreamlit)** – An end-to-end DS project predicting property values using multi-variate regression, featuring a Streamlit dashboard for user interaction.
 
