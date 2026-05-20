@@ -34,8 +34,8 @@ Passionate about the intersection of data and intelligence. I specialize in buil
 ---
 
 ## 📫 Let's Connect!
-- 💼 **LinkedIn:** [linkedin.com/in/mahezano](https://linkedin.com/in/mahezano)
-- 📧 **Email:** [maheznovra@email.com](mailto:maheznovra@email.com)
+- 💼 **LinkedIn:** [linkedin.com/in/mahezano](https://linkedin.com/in/mahezanovrayuda)
+- 📧 **Email:** [maheznovra@email.com](mailto:mahezanovrayuda@gmail.com)
 - 🌐 **Portfolio:** [Optional: Link to your personal website]
 
 ---
