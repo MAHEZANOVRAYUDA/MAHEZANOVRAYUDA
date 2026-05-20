@@ -30,13 +30,6 @@ Passionate about the intersection of data and intelligence. I specialize in buil
 *   *Proficient in building clean, documented, and reproducible data workflows.*
 *   *Focusing on building automated data ingestion scripts and database optimization.*
 
----
-
-## 📈 GitHub Statistics
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=MAHEZANOVRAYUDA&show_icons=true&theme=tokyonight" alt="Maheza's Stats" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAHEZANOVRAYUDA&layout=compact&theme=tokyonight" alt="Top Languages" height="150" />
-</p>
 
 ---
 
