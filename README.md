@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER (SELF-HOSTED SVG) -->
-<img src="./assets/hero-banner.svg" width="100%" alt="Maheza Novrayuda — AI/ML Engineer, Data Scientist, Data Engineer" />
+<img src="./assets/hero-banner-v2.svg" width="100%" alt="Maheza Novrayuda — AI/ML Engineer, Data Scientist, Data Engineer" />
 
 <!-- DYNAMIC TYPING SUBTITLE -->
 <a href="https://portofolio-maheza-novrayuda.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1100&color=7DCFFF&center=true&vCenter=true&multiline=false&width=880&height=36&lines=Streaming+Medallion+Lakehouses+(DuckDB+%C2%B7+Redpanda+%C2%B7+Airflow);Audit-Ready+Hybrid+RAG+%26+Zero-Hallucination+Financial+AI;Prescriptive+Optimization+(CATE+Uplift+%C2%B7+HiGHS+MILP%2FSimplex);Real-Time+Computer+Vision+%26+Offline+Edge-AI+(YOLOv8+%C2%B7+Hailo+NPU)" alt="Engineering Focus Typing SVG" /></a>
