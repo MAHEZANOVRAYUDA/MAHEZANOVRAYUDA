@@ -22,9 +22,42 @@
 
 ## ⚡ Engineering Profile
 
-I am an **AI Systems, Data Engineering & Applied Machine Learning Engineer** and **Informatics Engineering Researcher** at **Universitas Putra Indonesia YPTK Padang** (West Sumatra, Indonesia).
+I am an **AI Systems, Data Engineering & Applied Machine Learning Engineer** and **Research Assistant at LPPM Universitas Putra Indonesia YPTK Padang** (B.Sc. Informatics Engineering, 2023–2027), based in Padang, West Sumatra, Indonesia.
 
-I build **end-to-end, production-grade intelligence systems** grounded in First Principles—bridging **streaming data lakehouses**, **causal & operations-research optimization**, **zero-hallucination Hybrid RAG**, and **real-time edge computer vision**. Every system I ship prioritizes **strict data contracts, zero data leakage, deterministic auditability, automated test verification, and resource-efficient execution** (from cloud platforms down to 8 GB laptops and Raspberry Pi 5 + Hailo NPU field boxes).
+I build **end-to-end, production-grade intelligence systems** grounded in First Principles—bridging **streaming data lakehouses**, **causal & operations-research optimization**, **zero-hallucination Hybrid RAG**, and **real-time edge computer vision**. Beyond applied research, my track record spans **government data center security forensics** (`Diskominfo Padang`), **466k+ scale financial risk modeling** (`ID/X Partners`), and **national AI talent acceleration** (`Telkom Digistar Club` & `Indigo Telkom`).
+
+---
+
+## 💼 Experience, Research & Impact
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🔬 Research Assistant — LPPM UPI YPTK Padang</b> <i>(Jun 2026 – Present)</i>
+      <ul>
+        <li>Leading applied research across Computer Vision, Edge AI (<code>Raspberry Pi 5 + Hailo NPU</code>), &amp; Explainable AI.</li>
+        <li>Co-authored <b>2 peer-reviewed journal papers</b> in <i>Jurnal KomtekInfo</i> (indexed with Crossref DOI).</li>
+      </ul>
+      <b>🏛️ Data Center Intern — Diskominfo Padang</b> <i>(Apr 2026 – Jun 2026)</i>
+      <ul>
+        <li>Forensic audit of <b>450,000+ SSH auth logs</b> (872+ unique threat actors) &amp; <b>213,000+ Nginx requests</b>.</li>
+        <li>Implemented Fail2Ban / SSH hardening &amp; completed a 75-control web security audit.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <b>📊 Data Scientist Virtual Intern — ID/X Partners × Rakamin</b> <i>(Feb – Mar 2026)</i>
+      <ul>
+        <li>Engineered a Credit Risk Scoring Engine on <b>466,285 loan records</b> (75 features) using WoE/IV &amp; Gradient Boosting.</li>
+        <li>Achieved <b>97.86% Accuracy</b> &amp; <b>97.35% AUC-ROC</b>, deployed to an interactive Streamlit scorecard.</li>
+      </ul>
+      <b>🚀 Talent Acceleration &amp; Leadership</b>
+      <ul>
+        <li><b>Digistar Club (Telkom Indonesia):</b> AI Ecosystem &amp; Cloud-Native ML Pipeline track <i>(May 2026 – Present)</i>.</li>
+        <li><b>Indigo Telkom (Nov 2025)</b> &amp; <b>UKM IT Cybernetix</b> Supervisory Board / Backend Dev <i>(2024 – Present)</i>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -155,7 +188,7 @@ flowchart LR
       <h4>🛣️ <a href="https://github.com/MAHEZANOVRAYUDA/Intelligent-Transportation-System-Sitinjau-Lawuik">Sitinjau Lauik Intelligent Transportation System</a></h4>
       <img src="https://img.shields.io/badge/Tests-35%2F35_Passing-2ea44f?style=flat-square" alt="Tests Passing" />
       <img src="https://img.shields.io/badge/Standard-PKJI_2023-f7768e?style=flat-square" alt="PKJI 2023" />
-      <p><b>Real-Time Computer Vision Traffic &amp; Road Capacity Telemetry (Dishub Sumbar × UPI YPTK).</b></p>
+      <p><b>Real-Time Computer Vision Traffic &amp; Road Capacity Telemetry (<code>PKJI 2023</code> &amp; <code>UU No. 22/2009</code>).</b></p>
       <ul>
         <li><code>YOLOv8 Nano</code> multi-class detection paired with a <code>7-DOF Kalman Filter</code> &amp; Mahalanobis-IoU data association.</li>
         <li>2D Cross-Product virtual line crossing &amp; frame-skip stabilization for steep-grade corridors (&ge; 8% slope).</li>
@@ -168,13 +201,13 @@ flowchart LR
 
 ---
 
-## 🔬 Applied Computer Vision Research & Enterprise Data Engineering
+## 🔬 Peer-Reviewed Publications & Applied Research
 
-| Project | Engineering Focus &amp; Quantitative Rigor | Core Stack |
+| Publication / Project | Engineering Focus &amp; Quantitative Rigor | Core Stack / DOI |
 | :--- | :--- | :--- |
-| **[UAV Small Object Detection (`YOLOv8s-P2-CBAM-WIoU`)](https://github.com/MAHEZANOVRAYUDA/Optimasi-Deteksi-Objek-Kecil-pada-Citra-UAV-Menggunakan-YOLOv8-dengan-P2-CBAM-dan-Wise-IoU-Loss)** | Tackles tiny objects (`< 32×32 px`) on `VisDrone2019-DET` via a P2 stride-4 head, CBAM spatial/channel attention, &amp; Wise-IoU loss. Includes 4-scenario ablation, 95% CI Paired Bootstrap, &amp; XAI feature activation analysis. | `PyTorch` · `YOLOv8` · `CBAM` · `Wise-IoU` · `XAI` |
-| **[Photometric Robustness for Pothole Classification](https://github.com/MAHEZANOVRAYUDA/pothole-classification-photometric-robustness)** | Evaluates `EfficientNet-B0` &amp; `MobileNetV3-Large` across **110 controlled runs** under synthetic photometric degradation. Enforces **5-Fold Stratified Group K-Fold + Union-Find deduplication** (zero leakage), `Grad-CAM`, &amp; Paired Bootstrap *(Target: SINTA 2/3)*. | `PyTorch CUDA` · `EfficientNet` · `MobileNetV3` · `Grad-CAM` |
-| **[Olist E-Commerce End-to-End Data Pipeline](https://github.com/MAHEZANOVRAYUDA/Olist-E-Commerce-Data-Engineering-Project)** | Processes 100k+ records across 9 raw datasets into a **Kimball Star Schema** (`dim_*`, `fact_*`) with automated `Airflow` DAGs, `Kafka` streaming demo, RFM customer segmentation, &amp; BI dashboarding. | `PySpark 3.5` · `Airflow 2.9` · `Kafka` · `PostgreSQL 15` · `Docker` |
+| **[UAV Small Object Detection (`YOLOv8s-P2-CBAM-WIoU v3`)](https://github.com/MAHEZANOVRAYUDA/Optimasi-Deteksi-Objek-Kecil-pada-Citra-UAV-Menggunakan-YOLOv8-dengan-P2-CBAM-dan-Wise-IoU-Loss)** | Published in *Jurnal KomtekInfo* (Vol. 10, No. 4, pp. 170–176). Tackles tiny objects (`< 32×32 px`) on `VisDrone2019-DET` via a P2 stride-4 head, CBAM attention, &amp; Wise-IoU v3 (`30.5 FPS`, `mAP_small 14.16%`, 1,000-iter Paired Bootstrap). | `PyTorch` · `YOLOv8` · [DOI: 10.35134/komtekinfo.v10i4.720](https://doi.org/10.35134/komtekinfo.v10i4.720) |
+| **[Photometric Robustness &amp; Grad-CAM Reliability (Potholes)](https://github.com/MAHEZANOVRAYUDA/pothole-classification-photometric-robustness)** | Published in *Jurnal KomtekInfo* (Vol. 11, No. 3, pp. 181–186). Evaluates `EfficientNet-B0` &amp; `MobileNetV3-Large` (`129.83 FPS`) across **110 runs** with **5-Fold SGKF + Union-Find deduplication** &amp; Spearman Grad-CAM sanity checks. | `PyTorch CUDA` · `Grad-CAM` · [DOI: 10.35134/komtekinfo.v11i3.721](https://doi.org/10.35134/komtekinfo.v11i3.721) |
+| **[Olist E-Commerce End-to-End Data Pipeline](https://github.com/MAHEZANOVRAYUDA/Olist-E-Commerce-Data-Engineering-Project)** | Processes 100k+ records across 9 raw tables into a **Kimball Star Schema** (`dim_*`, `fact_*`) with automated `Airflow` DAGs, `Kafka` streaming demo, RFM customer segmentation, &amp; BI dashboarding. | `PySpark 3.5` · `Airflow 2.9` · `Kafka` · `PostgreSQL 15` · `Docker` |
 
 <details>
 <summary><b>📚 Earlier Foundations, Academic Systems &amp; Multi-Case ML Archive (Click to Expand)</b></summary>
@@ -237,9 +270,11 @@ flowchart LR
 <p>
   <b>Backend, WebGIS, MLOps &amp; Quality Assurance</b><br/>
   <img src="https://img.shields.io/badge/FastAPI-1a1b27?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Django%205-1a1b27?style=for-the-badge&logo=django&logoColor=092E20" alt="Django" />
   <img src="https://img.shields.io/badge/Next.js%2014-1a1b27?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Streamlit-1a1b27?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Pydantic%20v2-1a1b27?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/MLflow-1a1b27?style=for-the-badge&logo=mlflow&logoColor=0194E2" alt="MLflow" />
   <img src="https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/Prometheus-1a1b27?style=for-the-badge&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
   <img src="https://img.shields.io/badge/Pytest%20%26%20Ruff-1a1b27?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="Pytest Ruff" />
@@ -276,8 +311,7 @@ flowchart LR
 | :--- | :--- |
 | 🌐 **Portfolio Website** | [portofolio-maheza-novrayuda.vercel.app](https://portofolio-maheza-novrayuda.vercel.app) |
 | 💼 **LinkedIn** | [linkedin.com/in/mahezanovrayuda](https://www.linkedin.com/in/mahezanovrayuda/) |
-| 📧 **Personal Email** | [mahezanovrayuda@gmail.com](mailto:mahezanovrayuda@gmail.com) |
-| 🎓 **Academic Email** | [maheza.novrayuda@upiyptk.ac.id](mailto:maheza.novrayuda@upiyptk.ac.id) |
+| 📧 **Email** | [mahezanovrayuda@gmail.com](mailto:mahezanovrayuda@gmail.com) |
 | 📍 **Location** | Padang, West Sumatra, Indonesia |
 
 <br/>
