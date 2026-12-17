@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Maheza Novrayuda — AI Systems Architect, Data &amp; Lakehouse Engineer, Applied ML Researcher</title>
+  <desc id="hero-desc">Hero banner featuring Maheza Novrayuda and core engineering specializations.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13141f" />
+      <stop offset="55%" stop-color="#1a1b27" />
+      <stop offset="100%" stop-color="#24283b" />
+    </linearGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0" />
+      <stop offset="25%" stop-color="#7aa2f7" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#7dcfff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="glow-blue" cx="82%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#7dcfff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#1a1b27" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-cyan" cx="15%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#1a1b27" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="tech-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2f354d" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Base Container -->
+  <rect width="1200" height="260" rx="14" fill="url(#bg-grad)" />
+  <rect width="1200" height="260" rx="14" fill="url(#tech-grid)" />
+  <rect width="1200" height="260" rx="14" fill="url(#glow-blue)" />
+  <rect width="1200" height="260" rx="14" fill="url(#glow-cyan)" />
+  <rect x="1" y="1" width="1198" height="258" rx="13" fill="none" stroke="#2f354d" stroke-width="1.5" />
+
+  <!-- Subtle Architectural Topology Motif (Right Side) -->
+  <g stroke="#414868" stroke-width="1.2" fill="none" opacity="0.75">
+    <line x1="935" y1="68" x2="1030" y2="105" />
+    <line x1="1030" y1="105" x2="1120" y2="62" />
+    <line x1="1030" y1="105" x2="975" y2="178" />
+    <line x1="1030" y1="105" x2="1115" y2="172" />
+    <line x1="975" y1="178" x2="1115" y2="172" />
+  </g>
+  <g>
+    <circle cx="935" cy="68" r="5" fill="#7aa2f7" />
+    <circle cx="1030" cy="105" r="7" fill="#7dcfff" />
+    <circle cx="1030" cy="105" r="14" fill="none" stroke="#7dcfff" stroke-opacity="0.35" stroke-width="1.5" />
+    <circle cx="1120" cy="62" r="4.5" fill="#bb9af7" />
+    <circle cx="975" cy="178" r="5" fill="#9ece6a" />
+    <circle cx="1115" cy="172" r="4.5" fill="#ff9e64" />
+  </g>
+
+  <!-- Top Eyebrow Pill -->
+  <rect x="56" y="34" width="388" height="26" rx="13" fill="#24283b" stroke="#3b4261" stroke-width="1" />
+  <circle cx="74" cy="47" r="4" fill="#9ece6a" />
+  <text x="88" y="51" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#a9b1d6">
+    APPLIED AI &amp; DATA SYSTEMS ENGINEER · PADANG, ID
+  </text>
+
+  <!-- Main Name -->
+  <text x="56" y="114" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8" fill="#c0caf5">
+    Maheza Novrayuda
+  </text>
+
+  <!-- Role Subtitle -->
+  <text x="56" y="148" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="500" fill="#7dcfff">
+    AI Systems Architect · Data &amp; Lakehouse Engineer · Applied ML Researcher
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="56" y="172" width="760" height="2" rx="1" fill="url(#accent-line)" />
+
+  <!-- Specialization Pills -->
+  <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="56" y="192" width="176" height="30" rx="6" fill="#1f2335" stroke="#3b4261" stroke-width="1" />
+    <text x="144" y="211" text-anchor="middle" fill="#7aa2f7">Medallion Lakehouse</text>
+
+    <rect x="244" y="192" width="150" height="30" rx="6" fill="#1f2335" stroke="#3b4261" stroke-width="1" />
+    <text x="319" y="211" text-anchor="middle" fill="#bb9af7">Hybrid RAG (XAI)</text>
+
+    <rect x="406" y="192" width="174" height="30" rx="6" fill="#1f2335" stroke="#3b4261" stroke-width="1" />
+    <text x="493" y="211" text-anchor="middle" fill="#9ece6a">HiGHS MILP / Causal</text>
+
+    <rect x="592" y="192" width="184" height="30" rx="6" fill="#1f2335" stroke="#3b4261" stroke-width="1" />
+    <text x="684" y="211" text-anchor="middle" fill="#ff9e64">YOLOv8 &amp; Hailo Edge-AI</text>
+  </g>
+</svg>

@@ -1,26 +1,18 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:24283b,100:414868&height=210&section=header&text=Maheza%20Novrayuda&fontSize=46&fontColor=7aa2f7&fontAlignY=38&desc=AI%20Systems%20Architect%20%E2%80%A2%20Data%20%26%20Lakehouse%20Engineer%20%E2%80%A2%20Applied%20ML%20Researcher&descSize=16&descAlignY=62&descColor=c0caf5&animation=fadeIn" width="100%" alt="Maheza Novrayuda Hero Banner" />
+<!-- HERO BANNER (SELF-HOSTED SVG) -->
+<img src="./assets/hero-banner.svg" width="100%" alt="Maheza Novrayuda — AI Systems Architect, Data & Lakehouse Engineer, Applied ML Researcher" />
 
 <!-- DYNAMIC TYPING SUBTITLE -->
-<a href="https://portofolio-maheza-novrayuda.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=7DCFFF&center=true&vCenter=true&multiline=false&width=760&height=40&lines=Architecting+Streaming+Medallion+Lakehouses+(DuckDB+%C2%B7+Redpanda+%C2%B7+Airflow);Building+Audit-Ready+Hybrid+RAG+%26+Zero-Hallucination+AI+Engines;Solving+Prescriptive+Optimization+(CATE+Uplift+%C2%B7+HiGHS+MILP%2FSimplex);Deploying+Real-Time+Computer+Vision+%26+Offline+Edge-AI+(YOLOv8+%C2%B7+Hailo+NPU)" alt="Engineering Focus Typing SVG" />
-</a>
+<a href="https://portofolio-maheza-novrayuda.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1100&color=7DCFFF&center=true&vCenter=true&multiline=false&width=880&height=36&lines=Streaming+Medallion+Lakehouses+(DuckDB+%C2%B7+Redpanda+%C2%B7+Airflow);Audit-Ready+Hybrid+RAG+%26+Zero-Hallucination+Financial+AI;Prescriptive+Optimization+(CATE+Uplift+%C2%B7+HiGHS+MILP%2FSimplex);Real-Time+Computer+Vision+%26+Offline+Edge-AI+(YOLOv8+%C2%B7+Hailo+NPU)" alt="Engineering Focus Typing SVG" /></a>
 
 <br/>
 
 <!-- TOP ACTION & IDENTITY BADGES -->
 <p>
-  <a href="https://portofolio-maheza-novrayuda.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Showcase-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
-  </a>
-  <a href="https://www.linkedin.com/in/mahezanovrayuda/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mahezanovrayuda@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://portofolio-maheza-novrayuda.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live_Showcase-7aa2f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" /></a>
+  <a href="https://www.linkedin.com/in/mahezanovrayuda/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mahezanovrayuda@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=MAHEZANOVRAYUDA&label=Profile+Views&color=414868&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -272,8 +264,6 @@ flowchart LR
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAHEZANOVRAYUDA&layout=compact&theme=tokyonight&hide_border=true&hide=html&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" height="165" alt="Maheza Top Languages" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=MAHEZANOVRAYUDA&theme=tokyonight&hide_border=true&background=1a1b27&ring=7aa2f7&fire=ff9e64&currStreakLabel=7dcfff" height="165" alt="Maheza GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MAHEZANOVRAYUDA&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=7dcfff&point=ff9e64&area=true" width="100%" alt="Maheza Contribution Activity Graph" />
 </div>
 
 ---
