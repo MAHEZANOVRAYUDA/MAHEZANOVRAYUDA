@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="100%" height="190" role="img" aria-labelledby="arch-title">
+  <title id="arch-title">End-to-End AI &amp; Data Systems Architecture Blueprint</title>
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13141f" />
+      <stop offset="100%" stop-color="#1a1b27" />
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7dcfff" />
+    </marker>
+  </defs>
+
+  <rect width="1200" height="190" rx="12" fill="url(#card-bg)" stroke="#2f354d" stroke-width="1.5" />
+
+  <!-- Stage 1 -->
+  <rect x="24" y="34" width="206" height="122" rx="10" fill="#1f2335" stroke="#7aa2f7" stroke-width="1.5" />
+  <text x="127" y="62" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#7aa2f7">1. INGESTION &amp; EDGE</text>
+  <text x="127" y="88" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">UAV · RTSP · Redpanda</text>
+  <text x="127" y="108" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">Kafka · Apache Airflow</text>
+  <text x="127" y="132" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11" fill="#9ece6a">RPi 5 + Hailo NPU</text>
+
+  <line x1="232" y1="95" x2="256" y2="95" stroke="#7dcfff" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Stage 2 -->
+  <rect x="260" y="34" width="206" height="122" rx="10" fill="#1f2335" stroke="#7dcfff" stroke-width="1.5" />
+  <text x="363" y="62" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#7dcfff">2. LAKEHOUSE &amp; GIS</text>
+  <text x="363" y="88" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">Bronze → Silver → Gold</text>
+  <text x="363" y="108" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">DuckDB · Polars · PySpark</text>
+  <text x="363" y="132" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11" fill="#a9b1d6">Pydantic v2 · Rasterio · H3</text>
+
+  <line x1="468" y1="95" x2="492" y2="95" stroke="#7dcfff" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Stage 3 -->
+  <rect x="496" y="34" width="206" height="122" rx="10" fill="#1f2335" stroke="#bb9af7" stroke-width="1.5" />
+  <text x="599" y="62" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#bb9af7">3. INTELLIGENCE</text>
+  <text x="599" y="88" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">ST-GCN · LightGBM · CATE</text>
+  <text x="599" y="108" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">Hybrid RAG (Qdrant+BM25)</text>
+  <text x="599" y="132" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11" fill="#a9b1d6">YOLOv8 · Kalman Filter</text>
+
+  <line x1="704" y1="95" x2="728" y2="95" stroke="#7dcfff" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Stage 4 -->
+  <rect x="732" y="34" width="206" height="122" rx="10" fill="#1f2335" stroke="#9ece6a" stroke-width="1.5" />
+  <text x="835" y="62" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#9ece6a">4. OPTIMIZE &amp; AUDIT</text>
+  <text x="835" y="88" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">HiGHS MILP / Simplex LP</text>
+  <text x="835" y="108" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">TreeSHAP · Grad-CAM</text>
+  <text x="835" y="132" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11" fill="#a9b1d6">Verbatim Fact-Checker</text>
+
+  <line x1="940" y1="95" x2="964" y2="95" stroke="#7dcfff" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Stage 5 -->
+  <rect x="968" y="34" width="208" height="122" rx="10" fill="#1f2335" stroke="#ff9e64" stroke-width="1.5" />
+  <text x="1072" y="62" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="12" font-weight="700" fill="#ff9e64">5. PRODUCTION OPS</text>
+  <text x="1072" y="88" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">FastAPI · Next.js · Django</text>
+  <text x="1072" y="108" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#c0caf5">Deck.gl · MapLibre · PMTiles</text>
+  <text x="1072" y="132" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="11" fill="#a9b1d6">Prometheus · Pytest · Docker</text>
+</svg>
