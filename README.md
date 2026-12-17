@@ -92,11 +92,11 @@ I build **end-to-end, production-grade intelligence systems** grounded in First 
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>👁️ Computer Vision &amp; Offline Edge-AI</h3>
+      <h3>👁️ Computer Vision, Edge-AI &amp; Geospatial (GIS)</h3>
       <ul>
         <li><b>UAV &amp; Traffic Vision:</b> Custom <code>YOLOv8</code> (P2 detection layer, CBAM attention, Wise-IoU loss), <code>7-DOF Kalman Filter</code> tracking &amp; Mahalanobis-IoU association.</li>
-        <li><b>Hardware-Aware Edge Deployment:</b> 100% offline-first rapid disaster assessment on <code>Drone + Raspberry Pi 5 + Hailo NPU</code> with <code>GeoJSON</code> Web-GIS output.</li>
-        <li><b>Rigorous Research Protocol:</b> 5-Fold Stratified Group K-Fold + Union-Find deduplication, <code>Grad-CAM</code>, &amp; Paired Bootstrap 95% CI.</li>
+        <li><b>Geospatial &amp; Offline Web-GIS:</b> Raster/vector pipelines (<code>Rasterio</code>, <code>Shapely</code>, <code>PyProj</code> UTM, <code>H3</code> hexagonal indexing) &amp; interactive maps (<code>Deck.gl</code>, <code>MapLibre GL</code>, <code>PMTiles</code>, <code>GeoJSON</code>).</li>
+        <li><b>Hardware-Aware Edge &amp; Research:</b> 100% offline disaster mapping on <code>Drone + RPi 5 + Hailo NPU</code>, 5-Fold SGKF + Union-Find deduplication, &amp; <code>Grad-CAM</code> XAI.</li>
       </ul>
     </td>
   </tr>
@@ -130,7 +130,7 @@ flowchart LR
         <li>Market Transmission Asymmetry (APT) &amp; <code>Isolation Forest</code> anomaly detection + <code>TreeSHAP</code> causal XAI.</li>
         <li>Minimum-Cost Network Flow optimization using <code>HiGHS Simplex LP</code> on a <code>Polars + DuckDB</code> Medallion backend.</li>
       </ul>
-      <p><b>Stack:</b> <code>Python 3.13</code> · <code>FastAPI</code> · <code>Polars</code> · <code>DuckDB</code> · <code>Next.js 14</code> · <code>Deck.gl</code></p>
+      <p><b>Stack:</b> <code>Python 3.13</code> · <code>FastAPI</code> · <code>Polars</code> · <code>DuckDB</code> · <code>H3</code> · <code>Shapely</code> · <code>Next.js 14</code> · <code>Deck.gl</code> · <code>MapLibre GL</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>⚡ <a href="https://github.com/MAHEZANOVRAYUDA/AETHER-DC-GreenOps-AI">AETHER-DC GreenOps AI</a> · <a href="https://aether-dc-greenops-ai.streamlit.app/">🌐 Live App</a></h4>
@@ -179,10 +179,10 @@ flowchart LR
       <p><b>Autonomous Edge-AI &amp; Web-GIS Rapid Disaster Assessment (Flash Flood &amp; Landslide Mitigation).</b></p>
       <ul>
         <li>Consumer UAV imagery processed on a portable <code>Raspberry Pi 5 + Hailo NPU</code> Edge-AI Field Box with zero internet dependency.</li>
-        <li>Outputs georeferenced <code>GeoJSON</code> hazard polygons, impacted area (m²/Ha), severed road detection, Before–After comparison, &amp; PDF Sitrep.</li>
-        <li>4-layer scientific pipeline with strict anti-data leakage protocol.</li>
+        <li>Georeferenced raster/vector pipeline (<code>Rasterio</code>, <code>PyProj</code> UTM 47S, <code>Shapely</code>) outputting <code>GeoJSON</code> hazard polygons, impacted area (m²/Ha), &amp; PDF Sitrep.</li>
+        <li>Offline-first Web-GIS dashboard rendered with <code>MapLibre GL JS</code> &amp; <code>PMTiles</code> vector tiles.</li>
       </ul>
-      <p><b>Stack:</b> <code>Python</code> · <code>Hailo NPU</code> · <code>Raspberry Pi 5</code> · <code>UAV Vision</code> · <code>Web-GIS</code> · <code>GeoJSON</code></p>
+      <p><b>Stack:</b> <code>Python</code> · <code>Hailo NPU</code> · <code>Rasterio</code> · <code>Shapely</code> · <code>PyProj</code> · <code>MapLibre GL</code> · <code>PMTiles</code> · <code>React</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>🛣️ <a href="https://github.com/MAHEZANOVRAYUDA/Intelligent-Transportation-System-Sitinjau-Lawuik">Sitinjau Lauik Intelligent Transportation System</a></h4>
@@ -265,6 +265,18 @@ flowchart LR
   <img src="https://img.shields.io/badge/ONNX%20%2F%20FastEmbed-1a1b27?style=for-the-badge&logo=onnx&logoColor=7dcfff" alt="ONNX" />
   <img src="https://img.shields.io/badge/OpenCV-1a1b27?style=for-the-badge&logo=opencv&logoColor=9ece6a" alt="OpenCV" />
   <img src="https://img.shields.io/badge/RPi%205%20%2B%20Hailo%20NPU-1a1b27?style=for-the-badge&logo=raspberrypi&logoColor=C51A4A" alt="Raspberry Pi Hailo" />
+</p>
+
+<p>
+  <b>Geospatial, Remote Sensing &amp; Web-GIS</b><br/>
+  <img src="https://img.shields.io/badge/Deck.gl-1a1b27?style=for-the-badge&logo=webgl&logoColor=7aa2f7" alt="Deck.gl" />
+  <img src="https://img.shields.io/badge/MapLibre%20GL%20JS-1a1b27?style=for-the-badge&logo=mapbox&logoColor=7dcfff" alt="MapLibre GL JS" />
+  <img src="https://img.shields.io/badge/PMTiles%20(Offline%20Tiles)-1a1b27?style=for-the-badge&logo=openstreetmap&logoColor=9ece6a" alt="PMTiles" />
+  <img src="https://img.shields.io/badge/Rasterio%20(GeoTIFF)-1a1b27?style=for-the-badge&logo=python&logoColor=e0af68" alt="Rasterio" />
+  <img src="https://img.shields.io/badge/Shapely-1a1b27?style=for-the-badge&logo=python&logoColor=bb9af7" alt="Shapely" />
+  <img src="https://img.shields.io/badge/PyProj%20(UTM%20%2F%20CRS)-1a1b27?style=for-the-badge&logo=python&logoColor=7dcfff" alt="PyProj" />
+  <img src="https://img.shields.io/badge/Uber%20H3%20Spatial%20Index-1a1b27?style=for-the-badge&logo=uber&logoColor=c0caf5" alt="Uber H3" />
+  <img src="https://img.shields.io/badge/GeoJSON-1a1b27?style=for-the-badge&logo=geojson&logoColor=9ece6a" alt="GeoJSON" />
 </p>
 
 <p>
